@@ -5,6 +5,9 @@ type: software
 version: "0.6.0"
 date-released: "2026-12-08"
 license: MIT
+repository-code: "https://github.com/ckrmustafa/pleating-digital-shadow-v0"
+url: "https://doi.org/10.5281/zenodo.24973985"
+doi: "10.5281/zenodo.24973985"
 authors:
   - family-names: "Çakır"
     given-names: "Mustafa"
