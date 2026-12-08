@@ -141,7 +141,7 @@ If you use this software or experimental protocol, please cite the repository vi
 
 ## Acknowledgements
 
-The authors thank **MERDER Machinery and Automation** (Iskenderun, Turkey) for workshop infrastructure and mechanical design support. During the preparation of the manuscript and the interactive R-Shiny prototype, **Google Gemini** was utilized for structural editing, language refinement, and software prototyping support; all technical formulations, statistical verifications, and code audits were independently reviewed and verified by the authors.
+The authors thank **MERDER Machinery and Automation** (Iskenderun, Turkey) for workshop infrastructure and mechanical design support. During the preparation of the manuscript and the interactive R-Shiny prototype, **Google Gemini** and **Claude (Anthropic)** were utilized for structural editing, language refinement, and software prototyping support; all technical formulations, statistical verifications, and code audits were independently reviewed and verified by the authors.
 
 ## License
 
