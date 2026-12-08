@@ -17,7 +17,7 @@ Open-source software prototype, synthetic verification data, and 600 DPI figures
 | :--- | :--- | :--- | :--- |
 | **Mustafa Çakır** *(Corresponding Author)* | Iskenderun Technical University, Iskenderun Vocational School, Dept. of Electronics and Automation | mustafa.cakir@iste.edu.tr | [0000-0002-1794-9242](https://orcid.org/0000-0002-1794-9242) |
 | **Fırat Duman** | Iskenderun Technical University, Iskenderun Vocational School, Dept. of Electronics and Automation | firat.duman@iste.edu.tr | [0000-0002-2412-9867](https://orcid.org/0000-0002-2412-9867) |
-| **Mert Dertsiz** | MERDER Machinery and Automation, Iskenderun, Turkey | merderotomasyon@gmail.com | [0009-0003-1479-9327](https://orcid.org/0009-0003-1479-9327) |
+| **Mert Dertsiz** | MERDER Machinery and Automation (Mechatronics Technology), Iskenderun, Turkey | merderotomasyon@outlook.com | [0009-0003-1479-9327](https://orcid.org/0009-0003-1479-9327) |
 | **Selçuk Mıstıkoğlu** | Iskenderun Technical University, Faculty of Engineering, Dept. of Mechanical Engineering | selcuk.mistikoglu@iste.edu.tr | [0000-0003-2985-8310](https://orcid.org/0000-0003-2985-8310) |
 
 ---
@@ -141,8 +141,4 @@ If you use this software or experimental protocol, please cite the repository vi
 
 ## Acknowledgements
 
-The authors thank **MERDER Machinery and Automation** (Iskenderun, Turkey) for workshop infrastructure and mechanical design support. During the preparation of the manuscript and the interactive R-Shiny prototype, **Google Gemini** and **Claude (Anthropic)** were utilized for structural editing, language refinement, and software prototyping support; all technical formulations, statistical verifications, and code audits were independently reviewed and verified by the authors.
-
-## License
-
-This project is released under the [MIT License](LICENSE).
+The authors thank **MERDER Machinery and Automation** (Iskenderun, Turkey) for workshop infrastructure and mechanical design support. During the preparation of the manuscript, statistical verification checks, and development of the interactive R-Shiny prototype, **Google Gemini** and **Anthropic Claude** were utilized for structural editing, language refinement, drawing of flowcharts and conceptual architecture diagrams (Figures 1 and 2), code review, and software prototyping support; all technical formulations, visual contents, statistical verifications, and code audits were independently reviewed and verified by the authors.
