@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![R](https://img.shields.io/badge/R-4.6.1-276DC3.svg)](https://www.r-project.org/)
-[![Zenodo DOI](https://img.shields.io/badge/DOI-Zenodo%20Pending-lightgrey.svg)](https://zenodo.org/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24973985.svg)](https://doi.org/10.5281/zenodo.24973985)
 
 Open-source software prototype, synthetic verification data, and 600 DPI figures accompanying the conceptual study:
 
@@ -123,7 +123,7 @@ Reference templates are provided inside the `data/` directory.
 
 ## How to Cite
 
-If you use this software or experimental protocol, please cite the repository via the GitHub **"Cite this repository"** button (`CITATION.cff`) or the archived Zenodo release once minted:
+If you use this software or experimental protocol, please cite the repository via the GitHub **"Cite this repository"** button (`CITATION.cff`) or the archived Zenodo release (https://doi.org/10.5281/zenodo.24973985):
 
 ```bibtex
 @software{cakir2026pleating,
@@ -132,7 +132,8 @@ If you use this software or experimental protocol, please cite the repository vi
   year         = {2026},
   version      = {v0.6.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.24973985},
+  url          = {https://doi.org/10.5281/zenodo.24973985}
 }
 ```
 
@@ -140,7 +141,7 @@ If you use this software or experimental protocol, please cite the repository vi
 
 ## Acknowledgements
 
-The authors thank **MERDER Machinery and Automation** (Iskenderun, Turkey) for workshop infrastructure and mechanical design support. During the preparation of the manuscript and the interactive R-Shiny prototype, **Google Gemini** and **Claude (Antropic)** were utilized for structural editing, language refinement, and software prototyping support; all technical formulations, statistical verifications, and code audits were independently reviewed and verified by the authors.
+The authors thank **MERDER Machinery and Automation** (Iskenderun, Turkey) for workshop infrastructure and mechanical design support. During the preparation of the manuscript and the interactive R-Shiny prototype, **Google Gemini** was utilized for structural editing, language refinement, and software prototyping support; all technical formulations, statistical verifications, and code audits were independently reviewed and verified by the authors.
 
 ## License
 
