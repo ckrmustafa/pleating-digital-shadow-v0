@@ -1,0 +1,41 @@
+{
+  "title": "Digital Shadow-Based Quality and Energy Monitoring for a Pleating Roller: R-Shiny Prototype (v0)",
+  "description": "Open-source R-Shiny Digital Shadow v0 prototype (English and Turkish editions), synthetic verification workbook (Seed = 2026, R 4.6.1), CSV upload templates, and 600 DPI figures mapped to ISO 23247-2 for quality, vibration-based condition monitoring, and specific energy analysis of a pleating roller testbed.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "v0.6.0",
+  "keywords": [
+    "digital shadow",
+    "ISO 23247-2",
+    "pleating process",
+    "vibration-based condition monitoring",
+    "machine vision",
+    "energy efficiency",
+    "Taguchi L9",
+    "R-Shiny",
+    "Industrial IoT"
+  ],
+  "creators": [
+    {
+      "name": "Çakır, Mustafa",
+      "affiliation": "Iskenderun Technical University, Iskenderun Vocational School, Department of Electronics and Automation",
+      "orcid": "0000-0002-1794-9242"
+    },
+    {
+      "name": "Duman, Fırat",
+      "affiliation": "Iskenderun Technical University, Iskenderun Vocational School, Department of Electronics and Automation",
+      "orcid": "0000-0002-2412-9867"
+    },
+    {
+      "name": "Dertsiz, Mert",
+      "affiliation": "MERDER Machinery and Automation, Iskenderun, Turkey",
+      "orcid": "0009-0003-1479-9327"
+    },
+    {
+      "name": "Mıstıkoğlu, Selçuk",
+      "affiliation": "Iskenderun Technical University, Faculty of Engineering, Department of Mechanical Engineering",
+      "orcid": "0000-0003-2985-8310"
+    }
+  ]
+}

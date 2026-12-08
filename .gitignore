@@ -1,0 +1,19 @@
+# R / RStudio files
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Shiny & temporary outputs
+rsconnect/
+*.log
+*.tmp
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+~$*.xlsx
